@@ -10556,6 +10556,7 @@
     },
     {
       "displayName": "SoBe Burger",
+      "id": "sobeburger-1abd07",
       "locationSet": {"include": ["gb-eng"]},
       "tags": {
         "amenity": "fast_food",
